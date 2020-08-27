@@ -1,0 +1,4 @@
+In Class Programming 1(ICP)
+In this first programming project, I created a GitHub account and installed  GitHub desktop to my computer. Next i created a repository called Eric_Demo and initialized  it with a READme file and cloned it to my computer. This essentially duplicated the repository to my computer. I added a file to it and committed it to save the changes. Then to sync it to the remote repository, i pushed to the origin so it would be accessible to others and i also fetched it back from origin.
+
+In the next part, i created two directories, one  for source codes and the other for documentation. I took screenshots of my repository creation and added them to the documentation folder and committed the folder. Also i synchronized it remotely. I then installed webstorm on my computer and created an account on it. Then i created my first HTML document and,this i put in the source folder.
