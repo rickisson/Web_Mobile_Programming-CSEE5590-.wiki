@@ -8,3 +8,5 @@ In the next part, i created two directories, one  for source codes and the other
 In the next stage, i forked a repository called Angular and created a branch called Readme_edits.This way i can separately make changes to the branch that wont affect the Main. I also made changes to the branch by adding a new recommended code and committed to the branch only. Then i created a pull request  proposing the new changes. I also created an issue and synchronized everything to the remote repository. Finally i created a wiki page that i called WEB_ICP1. 
 
 [[https://github.com/rickisson/Eric_Demo/blob/master/Documentation/Eric_Demo%20repository.png|alt=demo repository]]
+
+[[https://github.com/rickisson/Eric_Demo/blob/master/Documentation/Repository%20created.png|alt=demo]]
