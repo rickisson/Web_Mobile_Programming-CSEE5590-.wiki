@@ -6,4 +6,4 @@ In this first programming project, I created a GitHub account and installed  Git
 In the next part, i created two directories, one  for source codes and the other for documentation. I took screenshots of my repository creation and added them to the documentation folder and committed the folder. Also i synchronized it remotely. I then installed webstorm on my computer and created an account on it. Then i created my first HTML document and,this i put in the source folder.
 
 In the next stage, i forked a repository called Angular and created a branch called Readme_edits.This way i can separately make changes to the branch that wont affect the Main. I also made changes to the branch by adding a new recommended code and committed to the branch only. Then i created a pull request  proposing the new changes. I also created an issue and synchronized everything to the remote repository. Finally i created a wiki page that i called WEB_ICP1. 
-![Eric_Demo repository](C:\Users\Eric .O\Documents\GitHub\Eric_Demo\Documentation\Eric_Demo repository)
+![](Documentation/New branch.png)
