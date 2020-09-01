@@ -1,1 +1,8 @@
-CREATING A HTML DOCUMENT
+CREATING A HTML DOCUMENT(web page)
+In this project, i created my first web page using HTML.My page is titled "Dogs Are Gifts From God" my page contains three headings and a few paragraphs.
+Then i created one ordered list and an unordered list as well using the <div> elements to make the backgrounds blue and white.
+I also added some pictures of my favorite dogs using the <img> element. Finally a cute video of a lovely dog playing in the water.
+Here is the snapshot of the entire code
+
+# SNAPSHOT OF SOURCE CODE.
+C:\Users\Eric .O\Documents\GitHub\Eric_Demo\ICP2 SOURCE AND DOCUMENTATION FOLDERS
