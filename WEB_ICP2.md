@@ -12,3 +12,5 @@ Here is the snapshot of the entire code
 ## OUTPUT OF THE SOURCE CODE
 ![output code](https://github.com/rickisson/Eric_Demo/blob/master/ICP2%20SOURCE%20AND%20DOCUMENTATION%20FOLDERS/Html%20code%20output2.png)
 
+![output code2](https://github.com/rickisson/Eric_Demo/blob/master/ICP2%20SOURCE%20AND%20DOCUMENTATION%20FOLDERS/html%20code%20output.png)
+
