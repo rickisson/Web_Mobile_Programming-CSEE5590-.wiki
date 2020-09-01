@@ -7,3 +7,5 @@ Here is the snapshot of the entire code
 # SNAPSHOT OF SOURCE CODE.
 ![Html code ](https://github.com/rickisson/Eric_Demo/blob/master/ICP2%20SOURCE%20AND%20DOCUMENTATION%20FOLDERS/html%20code.png)
 
+![html1](https://github.com/rickisson/Eric_Demo/blob/master/ICP2%20SOURCE%20AND%20DOCUMENTATION%20FOLDERS/html%20code1.png)
+
