@@ -5,4 +5,4 @@ I also added some pictures of my favorite dogs using the <img> element. Finally 
 Here is the snapshot of the entire code
 
 # SNAPSHOT OF SOURCE CODE.
-C:\Users\Eric .O\Documents\GitHub\Eric_Demo\ICP2 SOURCE AND DOCUMENTATION FOLDERS
+![Html code ](https://github.com/rickisson/Eric_Demo/blob/master/ICP2%20SOURCE%20AND%20DOCUMENTATION%20FOLDERS/html%20code.png)
