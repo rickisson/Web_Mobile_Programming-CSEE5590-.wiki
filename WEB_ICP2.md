@@ -24,4 +24,5 @@ Here are the screen shots of the source code below:
 
 
 ## SOURCE CODE FOR HTML GOOGLE PAGE
+![screenshot](https://github.com/rickisson/Eric_Demo/blob/master/ICP2%20SOURCE%20AND%20DOCUMENTATION%20FOLDERS/html%20web.png)
 
