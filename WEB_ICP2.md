@@ -14,3 +14,14 @@ Here is the snapshot of the entire code
 
 ![output code2](https://github.com/rickisson/Eric_Demo/blob/master/ICP2%20SOURCE%20AND%20DOCUMENTATION%20FOLDERS/html%20code%20output.png)
 
+
+## CREATING A GOOGLE HOME PAGE WITH RECENTLY OPENED TABS AND SOME NOTIFICATION ICONS
+     
+   In this assignment, i created a page that would include some notification icons and recently opened tabs.  
+A google logo and search bar have already been added. The HTML elements like <i> for image notifications was used in creating the icons
+I used the flex box and <div> tags to create tabs that represent recently opened pages. 
+Here are the screen shots of the source code below:
+
+
+## SOURCE CODE FOR HTML GOOGLE PAGE
+
