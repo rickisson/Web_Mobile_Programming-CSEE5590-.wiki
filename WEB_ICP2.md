@@ -36,3 +36,15 @@ Here are the screen shots of the source code below:
 
 
 
+
+### CSS COLOR GRID
+In this final assignment, i created a color grid using HTML and CSS elements. The div tag was essential in changing the colors.
+i created the Grid using the flex box properties.By adjusting the properties i created boxes of 70 x 70 and made sure it was center-aligned.
+Here are screenshots of the source code and picture of the color grid.
+
+
+### SOURCE CODE
+
+
+
+
