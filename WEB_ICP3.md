@@ -10,3 +10,4 @@ In this project, i used the bootstrap grid to create a page that is responsive w
 
 
 # OUTPUT
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/Bootstrapphoto.png)
