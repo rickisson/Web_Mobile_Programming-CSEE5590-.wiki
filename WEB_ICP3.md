@@ -1,5 +1,6 @@
 # # USING BOOTSTRAP GRID TO CREATE A RESPONSIVE WEB PAGE
 In this project, i used the bootstrap grid to create a page that is responsive when different sizes of browsers are used.
+I started off by adding the bootstrap scripts to the HTML page to enable its features.To all the images attached to the page, i added the image responsive class to make sure all the images would adjust or respond to the browser sizes. Then finally using the Bootstrap grid system, i created rows and columns with the different column grid classes to be able to respond to tablet browser sizes and desktop browsers. The code and output are allshown below.
 
 # Initializing Bootstrap scripts and libraries 
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/bootstrap1.png)
@@ -11,7 +12,7 @@ In this project, i used the bootstrap grid to create a page that is responsive w
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/Bootstrap3.png)
 
 
-# Output showing a responsive web page the changes according to different browser sizes.
+# Output showing a responsive web page that changes according to different browser sizes.
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/Bootstrapphoto.png)
 
 
@@ -37,3 +38,7 @@ Here is the code bellow.
 
 # This is what the default user interface looks like showing buttons for selection.
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/rps.before.png)
+
+# After computer and user make selections
+
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/rpc.after.png)
