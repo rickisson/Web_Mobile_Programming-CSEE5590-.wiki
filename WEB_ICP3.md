@@ -21,3 +21,8 @@ Here is the code bellow.
 # Initializing all the required scripts and flex container.
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/rpchtml1.png)
 
+# Creating Button emoji icons for selection
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/rpshtml2.png)
+
+# Javascript code showing 
+
