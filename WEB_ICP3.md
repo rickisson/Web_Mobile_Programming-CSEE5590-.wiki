@@ -27,3 +27,6 @@ Here is the code bellow.
 # Javascript code showing adding of event listners to buttons and setting up player selections.
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/rps.java1.png)
 
+# Output scores to DOM and Div
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/rps.java2.png)
+
