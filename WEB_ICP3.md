@@ -1,7 +1,7 @@
-# USING BOOTSTRAP GRID TO CREATE A RESPONSIVE WEB PAGE
+# # USING BOOTSTRAP GRID TO CREATE A RESPONSIVE WEB PAGE
 In this project, i used the bootstrap grid to create a page that is responsive when different sizes of browsers are used.
 
-# SOURCE CODE
+# Initializing Bootstrap scripts and libraries 
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/bootstrap1.png)
 
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/Bootstrap2.png)
@@ -9,7 +9,7 @@ In this project, i used the bootstrap grid to create a page that is responsive w
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/Bootstrap3.png)
 
 
-# OUTPUT
+# Output showing a responsive web page the changes according to different browser sizes.
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/Bootstrapphoto.png)
 
 
@@ -30,3 +30,7 @@ Here is the code bellow.
 # Output scores to DOM and Div
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/rps.java2.png)
 
+# Using conditional statements to check winners
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/rps.java3.png)
+
+# This is what the default user interface looks like
