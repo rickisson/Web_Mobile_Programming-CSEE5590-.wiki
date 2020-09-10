@@ -3,7 +3,7 @@ In this project, i used the bootstrap grid to create a page that is responsive w
 I started off by adding the bootstrap scripts to the HTML page to enable its features.To all the images attached to the page, i added the image responsive class to make sure all the images would adjust or respond to the browser sizes. Then finally using the Bootstrap grid system, i created rows and columns with the different column grid classes to be able to respond to tablet browser sizes and desktop browsers. The code and output are allshown below.
 
 # Initializing Bootstrap scripts and libraries and changing the color and font of headers.
-!![font](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/bootsrap.font.png)
+![font](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/bootsrap.font.png)
 
 # Adding image responsive class to all images to make them adjust to browser sizes.
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/Bootstrap2.png)
@@ -13,7 +13,7 @@ I started off by adding the bootstrap scripts to the HTML page to enable its fea
 
 
 # Output showing a responsive web page that changes according to different browser sizes.
-![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/Bootstrapphoto.png)
+![look](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/bootstrap.look.png)
 
 
 # ROCK PAPER SCISSORS GAME USING JAVASCRIPT
