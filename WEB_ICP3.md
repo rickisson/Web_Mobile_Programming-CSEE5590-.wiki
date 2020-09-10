@@ -24,5 +24,6 @@ Here is the code bellow.
 # Creating Button emoji icons for selection
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/rpshtml2.png)
 
-# Javascript code showing 
+# Javascript code showing adding of event listners to buttons and setting up player selections.
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/rps.java1.png)
 
