@@ -4,8 +4,10 @@ In this project, i used the bootstrap grid to create a page that is responsive w
 # Initializing Bootstrap scripts and libraries 
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/bootstrap1.png)
 
+# Adding image responsive class to all images to make them adjust to browser sizes.
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/Bootstrap2.png)
 
+# Adding the column grid classes to make page responsive.
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/Bootstrap3.png)
 
 
@@ -33,4 +35,5 @@ Here is the code bellow.
 # Using conditional statements to check winners
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/rps.java3.png)
 
-# This is what the default user interface looks like
+# This is what the default user interface looks like showing buttons for selection.
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP3%20SOURCE%20AND%20DOCUMENTATION/rps.before.png)
