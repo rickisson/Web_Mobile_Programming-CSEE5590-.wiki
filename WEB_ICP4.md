@@ -7,3 +7,4 @@ The same was done for the inner text using the document.getElementById().innerHT
 Also to each of the images in the page, i assigned to them a mouseover and mouseout functions.
 
 # HTML DOCUMENT
+![hoverhtmlpng](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/hover.html)
