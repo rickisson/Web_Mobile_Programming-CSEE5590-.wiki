@@ -1,1 +1,9 @@
+# HOVER IMAGE PHOTO GALLERY
+
+In this In Class Programming(ICP) 4, i used the mouseover, mouseout javascript functions to create an interactive web page
+such that when the user mouse hovers on the image, it changes the background of the empty frame with relevant images and text.
+The document.getElementById() function was used to select the background image and and replace it with the preview images. 
+The same was done for the inner text using the document.getElementById().innerHTML to select the old text and replace with the preview texts.
+Also to each of the images in the page, i assigned to them a mouseover and mouseout functions.
+
 # 
