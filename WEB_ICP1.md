@@ -24,9 +24,8 @@ In the next part, i created two directories, one  for source codes and the other
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP1%20SOURCE%20AND%20DOCUMENTATION/HTML%20doc.png)
 
 
-## OUTPUT CODE
-[[https://github.com/rickisson/Eric_Demo/blob/master/Source/2020-08-26%20(7).png|alt=demo]]
-
+## OUTPUT FROM FIRST HTML DOC
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP1%20SOURCE%20AND%20DOCUMENTATION/2020-08-26%20(7).png)
 
 
 In the next stage, i forked a repository called Angular and created a branch called Readme_edits.This way i can separately make changes to the branch that wont affect the Main. I also made changes to the branch by adding a new recommended code and committed to the branch only. Then i created a pull request  proposing the new changes. I also created an issue and synchronized everything to the remote repository. Finally i created a wiki page that i called WEB_ICP1. 
