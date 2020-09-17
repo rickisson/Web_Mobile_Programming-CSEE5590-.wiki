@@ -16,3 +16,6 @@ Also to each of the images in the page, i assigned to them a mouseover and mouse
 # BEFORE MOUSEOVER OUTPUT IMAGE
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/hover1.png)
 
+## MOUSE OVER EVENT WITH PREVIEW PICTURE REPLACING BACKGROUND IMGAGE
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/hover2.png)
+
