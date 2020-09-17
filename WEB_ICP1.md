@@ -8,8 +8,7 @@ In this first programming project, I created a GitHub account and installed  Git
 
 
 **CLONING OF REPOSITORY**
-[[https://github.com/rickisson/Eric_Demo/blob/master/Documentation/cloning%20to%20machine.png|alt=demo]]
-
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP1%20SOURCE%20AND%20DOCUMENTATION/cloning%20to%20machine.png)
 
 
 In the next part, i created two directories, one  for source codes and the other for documentation. I took screenshots of my repository creation and added them to the documentation folder and committed the folder. Also i synchronized it remotely. I then installed webstorm on my computer and created an account on it. Then i created my first HTML document and,this i put in the source folder.
