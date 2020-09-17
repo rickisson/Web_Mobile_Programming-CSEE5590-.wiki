@@ -36,8 +36,7 @@ In the next stage, i forked a repository called Angular and created a branch cal
 
 
 **NEW BRANCH---README_EDIT**
-[[https://github.com/rickisson/Eric_Demo/blob/master/Documentation/New%20branch.png|alt=demo]]
-
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP1%20SOURCE%20AND%20DOCUMENTATION/New%20branch.png)
 
 
 **ISSUE CREATED**
