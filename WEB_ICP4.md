@@ -22,7 +22,7 @@ Also to each of the images in the page, i assigned to them a mouseover and mouse
 
 
 # GITHUB USER FINDER.
-Githubs API makes it nice and simple to make a requestto the github server that will return a users Github repositories and the corresponding
+Githubs API makes it nice and simple to make a request to the github server that will return a users Github repositories and the corresponding
 data for each repo. In this project, i used the XMLHttpRequest to setup a connection to Githubs API server and request data from it. Once the 
 connection was established to the Githubs server using the GET request, i ran a function that will parse the returned data into JSON and then 
 display it as specified.
