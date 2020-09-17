@@ -4,6 +4,7 @@ In Class Programming 1(ICP)
 In this first programming project, I created a GitHub account and installed  GitHub desktop to my computer. Next i created a repository called Eric_Demo and initialized  it with a READme file and cloned it to my computer. This essentially duplicated the repository to my computer. I added a file to it and committed it to save the changes. Then to sync it to the remote repository, i pushed to the origin so it would be accessible to others and i also fetched it back from origin.
 
 **NEW REPOSITORY**
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP1%20SOURCE%20AND%20DOCUMENTATION/Repository%20created.png)
 
 **CLONING OF REPOSITORY**
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP1%20SOURCE%20AND%20DOCUMENTATION/cloning%20to%20machine.png)
