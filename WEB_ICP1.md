@@ -21,8 +21,7 @@ In the next part, i created two directories, one  for source codes and the other
 
 
 ## HTML Document
-![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP1%20SOURCE%20AND%20DOCUMENTATION/HTML%20doc.png)
-
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP1%20SOURCE%20AND%20DOCUMENTATION/HELLOWEB.png)
 
 ## OUTPUT FROM FIRST HTML DOC
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP1%20SOURCE%20AND%20DOCUMENTATION/2020-08-26%20(7).png)
