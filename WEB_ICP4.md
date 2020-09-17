@@ -8,3 +8,5 @@ Also to each of the images in the page, i assigned to them a mouseover and mouse
 
  # HTML DOCUMENT
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/hoverhtml.png)
+##  CSS STYLESHEET
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/hover.css.png)
