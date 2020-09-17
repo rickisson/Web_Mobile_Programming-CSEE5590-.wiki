@@ -6,5 +6,5 @@ The document.getElementById() function was used to select the background image a
 The same was done for the inner text using the document.getElementById().innerHTML to select the old text and replace with the preview texts.
 Also to each of the images in the page, i assigned to them a mouseover and mouseout functions.
 
-# HTML DOCUMENT
-![hoverhtmlpng](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/hover.html)
+ HTML DOCUMENT
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/hoverhtml.png)
