@@ -17,6 +17,7 @@ Also to each of the images in the page, i assigned to them a mouseover and mouse
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/hover1.png)
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/hover3.png)
 
+
 ## MOUSE OVER EVENT WITH PREVIEW PICTURE REPLACING BACKGROUND IMGAGE
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/hover2.png)
 
@@ -36,3 +37,8 @@ display it as specified.
 
 ## HTML DOCUMENT
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/apihtml.png)
+
+
+# OUTPUT SHOWING USERS SEARCH DETAILS( AVATAR,FOLLOWERS,LOCATION,NAME)
+
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/apioutput.png)
