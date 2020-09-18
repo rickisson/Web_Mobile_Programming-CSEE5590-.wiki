@@ -27,6 +27,8 @@ data for each repo. In this project, i used the XMLHttpRequest to setup a connec
 connection was established to the Githubs server using the GET request, i ran a function that will parse the returned data into JSON and then 
 display it as specified.
 
+## JAVASCRIPT DOCUMENT
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/apijs1.png)
 
 
 
