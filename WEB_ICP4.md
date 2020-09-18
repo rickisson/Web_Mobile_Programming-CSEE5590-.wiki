@@ -30,5 +30,5 @@ display it as specified.
 ## JAVASCRIPT DOCUMENT
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/apijs1.png)
 
-
+##![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP4%20SOURCE%20AND%20DOCUMENTATION/apijs2.png)
 
