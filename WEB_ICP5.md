@@ -1,0 +1,7 @@
+# MY TODO LIST WITH A COUNTDOWN TIMER
+In this project,i built a TODO list application which uses a countdown timer to notify a user of an added event using Angular.
+First I had to do some installations. I installed node.js on my computer and and then I installed the the Angular command line interface(CLI) using the command prompt. Next, I created a new project called My Todo list. To do that I used the following commands on the command line: ng new my-todo-list and ng serve --open to build the app and start a development server on the Localhost port.
+After that, i opened up my new project on my IDE and created my todo list.
+Below are snapshots of the app.component modules,html, typeScript and Css files used in the creation.
+
+# 
