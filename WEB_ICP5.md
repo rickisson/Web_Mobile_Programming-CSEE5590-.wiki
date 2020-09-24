@@ -11,13 +11,12 @@ Below are snapshots of the app.component modules,html, typeScript and Css files 
 # ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP5%20SOURCE%20AND%20DOCUMENTATION/html1.png)
 
 
-# ADDING A COUNTDOWN TIMER TO.
-At this stage the todo list was done and i proceeded to add on a countdown timer.
-To that i had to first of all install some modules using the command line interface. I installed a basic module called the Countdown module. 
-I also added the countdown module to the imports to make the modules accessible. Below is a snippet of the app.components module used for this project.
+# ADDING A COUNTDOWN TIMER.
+At this stage the todo list was done and I proceeded to add on a countdown timer.
+To do that I had to first of all install some modules using the command line interface. I installed a basic module called the Countdown module. 
+I also added the countdown module to the imports to make the modules accessible. 
+With this I would be able to set an added event to a specific time which could be modified to alert the user of an urgent event.
+Below is a snippet of the app.components module and CSS styling used to complete the project.
 
-# 
-
-
-With this i would be able to set an added event to a specific time which could be modified to alert the user of an urgent event.
+# ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP5%20SOURCE%20AND%20DOCUMENTATION/modules.png)
 
