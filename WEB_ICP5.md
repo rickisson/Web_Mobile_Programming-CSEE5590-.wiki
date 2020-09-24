@@ -22,5 +22,5 @@ Below is a snippet of the app.components module and CSS styling used to complete
 # ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP5%20SOURCE%20AND%20DOCUMENTATION/components.css.png)
 
 # USER INTERFACE OF MY TODO LSIT APP
-# 
+# ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP5%20SOURCE%20AND%20DOCUMENTATION/2020-09-24%20(1).png)
 
