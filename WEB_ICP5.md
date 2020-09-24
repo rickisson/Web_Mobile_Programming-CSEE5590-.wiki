@@ -4,4 +4,6 @@ First I had to do some installations. I installed node.js on my computer and and
 After that, i opened up my new project on my IDE and created my todo list.
 Below are snapshots of the app.component modules,html, typeScript and Css files used in the creation.
 
+# ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP5%20SOURCE%20AND%20DOCUMENTATION/components.ts1.png)
+
 # 
