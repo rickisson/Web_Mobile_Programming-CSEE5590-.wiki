@@ -6,4 +6,4 @@ Below are snapshots of the app.component modules,html, typeScript and Css files 
 
 # ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP5%20SOURCE%20AND%20DOCUMENTATION/components.ts1.png)
 
-# 
+# ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP5%20SOURCE%20AND%20DOCUMENTATION/components.ts2.png)
