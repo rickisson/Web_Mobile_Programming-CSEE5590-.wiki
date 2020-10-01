@@ -1,1 +1,3 @@
 In this in class project, i created an application 
+
+# ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP6%20SOURCE%20AND%20DOCUMENTATION/search.html.png)
