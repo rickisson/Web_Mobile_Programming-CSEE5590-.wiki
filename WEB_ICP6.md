@@ -17,3 +17,5 @@ In this in class project, i created an application
 # THE SEARCH RECIPE USER INTERFACE AND OUTPUT WHEN SEARCH DETAILS ARE INCLUDED
 
 # ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP6%20SOURCE%20AND%20DOCUMENTATION/output1.png)
+
+# ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP6%20SOURCE%20AND%20DOCUMENTATION/output2.png)
