@@ -19,5 +19,5 @@ Here are snippets of the update and delete methods that were used in this applic
 After adding the update and delete methods to the code, we can now add new books to our collection.
 Also we can edit already added books and update the database. Here are some screenshots of what editing and deleting look like 
 
-## 
+## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP7%20SOURCE%20AND%20DOCUMENTATION/mongoDBcreate.png)
 
