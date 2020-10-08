@@ -8,3 +8,6 @@ Here are snippets of the update and delete methods that were used in this applic
 
 # MONGO DATABASE CREATION
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP7%20SOURCE%20AND%20DOCUMENTATION/MongoDB.png)
+
+# ADDING UPDATE AND DELETE METHODS TO Book.js
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP7%20SOURCE%20AND%20DOCUMENTATION/books.js.png)
