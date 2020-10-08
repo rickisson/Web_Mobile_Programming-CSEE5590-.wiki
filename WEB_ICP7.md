@@ -21,3 +21,5 @@ Also we can edit already added books and update the database. Here are some scre
 
 ## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP7%20SOURCE%20AND%20DOCUMENTATION/mongoDBcreate.png)
 
+## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP7%20SOURCE%20AND%20DOCUMENTATION/MOngoDBbookscreation.png)
+
