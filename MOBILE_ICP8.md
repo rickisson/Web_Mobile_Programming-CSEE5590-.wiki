@@ -15,3 +15,6 @@ Below are snippets of the methods used.
 ## Using IDs to select differnt elemnets.
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP8%20SOURCE%20AND%20DOCUMENTATION/mainactivity1.java.png)
 
+# Setting up onClick listeners and checking for validation
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP8%20SOURCE%20AND%20DOCUMENTATION/mainactivity.java.png)
+
