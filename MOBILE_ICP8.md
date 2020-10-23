@@ -12,5 +12,6 @@ When the user types in the correct username and password it should navigate them
 So, i created another activity called HomeActivity and using Java code to complete the application.
 Below are snippets of the methods used.
 
-## 
+## Using IDs to select differnt elemnets.
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP8%20SOURCE%20AND%20DOCUMENTATION/mainactivity1.java.png)
 
