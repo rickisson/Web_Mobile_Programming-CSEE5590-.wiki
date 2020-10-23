@@ -5,4 +5,12 @@ This activity involved the downloading and installation of the Android Studio an
 The UI is made up of a text view that says login page and two input fields with a button to login with. When the user email and password are verified, the user is redirected to a welcome page. 
 
 ## creating the UI on the studio.
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP8%20SOURCE%20AND%20DOCUMENTATION/androidUI.png)
+
+Now all the buttons and text don't do anything. The next step is to program the components and make them work.
+When the user types in the correct username and password it should navigate them or redirect to another activity. 
+So, i created another activity called HomeActivity and using Java code to complete the application.
+Below are snippets of the methods used.
+
+## 
 
