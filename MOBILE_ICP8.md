@@ -21,4 +21,6 @@ Below are snippets of the methods used.
 
 At this point the project is completed. we can use the emulator to simulate our project.Below you can see the android emulator displaying our  basic login page.When the users details are validated, it takes them to the welcome page.
 
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP8%20SOURCE%20AND%20DOCUMENTATION/outputPhone.png)
+
 
