@@ -9,6 +9,6 @@ Here are some some code snippets for creating this application
 ## Using intents to navigate to Summary page and back to Order view
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP9%20SOURCE%20AND%20DOCUMENTATION/newactivity.png)
 
-#Using Implicit Intent to activate email app and send email of Order Summary and Explicit intent to go to Summary view
+## Using Implicit Intent to activate email app and send email of Order Summary and Explicit intent to redirect to Summary view
 ## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP9%20SOURCE%20AND%20DOCUMENTATION/Explicit%26implicitintents.png)
 
