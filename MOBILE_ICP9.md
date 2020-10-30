@@ -4,3 +4,7 @@ an Order button and a Summary button and three check boxes for selecting pizza t
 Here are some some code snippets for creating this application
 
 ## creating methods for the Order and Summary buttons.
+![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP9%20SOURCE%20AND%20DOCUMENTATION/orderbuttonmethods.png)
+
+## using redirect intent to navigate to summary page.
+
