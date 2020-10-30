@@ -7,8 +7,12 @@ Here are some some code snippets for creating this application
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP9%20SOURCE%20AND%20DOCUMENTATION/orderbuttonmethods.png)
 
 ## Using intents to navigate to Summary page and back to Order view
+
 ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP9%20SOURCE%20AND%20DOCUMENTATION/newactivity.png)
 
 ## Using Implicit Intent to activate email app and send email of Order Summary and Explicit intent to redirect to Summary view
+Explicit intents Specify the component to start by name (the fully-qualified class name) while Implicit Intents
+Do not name a specific component, but instead declare a general action to perform
+
 ## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP9%20SOURCE%20AND%20DOCUMENTATION/Explicit%26implicitintents.png)
 
