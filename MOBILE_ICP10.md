@@ -7,4 +7,7 @@ Also, when an item is clicked on, a new intent is started and the user is direct
 valuable information about the earthquake in the default web browser on the android phone.
 Here are some code snippets to achieve this.
 
+## CREATING A NEW URL AND MAKING A GET REQUEST USING THE OPENCONNECTION METHOD.
+### ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP10%20SOURCE%20AND%20DOCUMENTATION/2020-11-05%20(5).png)
+
 
