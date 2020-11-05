@@ -10,4 +10,12 @@ Here are some code snippets to achieve this.
 ## CREATING A NEW URL AND MAKING A GET REQUEST USING THE OPENCONNECTION METHOD.
 ### ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP10%20SOURCE%20AND%20DOCUMENTATION/2020-11-05%20(5).png)
 
+As you can see in the above snippet and Emulator, an earthquake list has been populated from the JSON data
+and also we are using an adapter to  help convert data items into view items. The view items are displayed inside 
+the listview.The next step is to write an intent to take the user to the website when a listview item is clicked.
+this is how we do it below.
+
+## CREATING AN INTENT TO OPEN WEBSITE WHEN LISTVIEW ITEM IS CLICKED ON.
+
+
 
