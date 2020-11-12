@@ -21,5 +21,8 @@ was taken, and then setting imageBitmap
 
 ## Audio Activity
 Here we are trying to use the devices microphone to record an audio.
-It involves creating a new recoder and giving it a bunch of methods .
+It involves creating a new media recoder and giving it a bunch of methods A few of them are setAudioSource(), setAudioEncoder(),
+setOutputFile(), prepare() and start().
+
+## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP11%20SOURCE%20AND%20DOCUMENTATION/2020-11-11%20(3).png)
 
