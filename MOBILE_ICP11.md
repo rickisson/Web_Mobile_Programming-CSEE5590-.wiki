@@ -32,6 +32,6 @@ In this activity, we require some permissions like ---uses-permission android:na
 This enables us access the devices external storage. 
 Then we use a FileOutputStream to save the data in bytes. Also we use a FileInputStream and a BufferReader to read them back into our app and rebuild our string using a StringBuilder.
 
-## 
+## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP11%20SOURCE%20AND%20DOCUMENTATION/2020-11-11%20(4).png)
 
 
