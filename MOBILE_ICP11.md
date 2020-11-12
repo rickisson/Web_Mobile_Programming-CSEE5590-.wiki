@@ -13,4 +13,7 @@ Then using the longitudes and latitude, we can locate the device with a marker.
 
 ## Camera Activity
 This activity involves using an intent to start the camera on the android phone and then take a picture.
-When the picture has been taken, it is set to the Image view as a thumbnail.
+When the picture has been taken, it is set to the Image view as a thumbnail.This is done by checking to see that the photo
+was taken, and then setting imageBitmap
+
+## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP11%20SOURCE%20AND%20DOCUMENTATION/2020-11-11%20(2).png)
