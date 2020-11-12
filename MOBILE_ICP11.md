@@ -13,7 +13,7 @@ Then using the longitudes and latitude, we can locate the device with a marker.
 
 ## Camera Activity
 This activity involves using an intent to start the camera on the android phone and then take a picture.
-Also we need to set the camera permission to allow access using--- <uses-permission android:name="android.permission.CAMERA" />
+Also we need to set the camera permission to allow access using--- uses-permission android:name="android.permission.CAMERA" />
 When the picture has been taken, it is set to the Image view as a thumbnail.This is done by checking to see that the photo
 was taken, and then setting imageBitmap
 
