@@ -1,4 +1,4 @@
-# ACCESSING HARDWARE COMPONENTS
+# ACCESSING HARDWARE COMPONENTS IN AN ANDROID SYSTEM.
 This ICP concentrates on the some key hardware features of our Android phone. writing intents to activate and use the camera feature on our phones, writing to a file and storing the texts, activating our phones audio application and using google maps for location.
 This application has four main activities, camera activity, location activity audio and storage activities.These four activities are controlled by the four buttons shown on the user interface below.
 
