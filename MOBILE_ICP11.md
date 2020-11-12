@@ -3,9 +3,14 @@ This ICP concentrates on the some key hardware features of our Android phone. wr
 This application has four main activities, camera activity, location activity audio and storage activities.
 
 ## Location activity
-This activity makes use of the goggle map API to access the location of the device. Also we have to set two important locations in the manifest file to enable this. Namely:
- <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+This activity makes use of the goggle map API to access the location of the device. 
+Also we have to set two important  permissions in the manifest file to enable this. Namely:
+uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 Then using the longitudes and latitude, we can locate the device with a marker.
 
-## 
+## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP11%20SOURCE%20AND%20DOCUMENTATION/2020-11-11%20(1).png)
+
+## Camera Activity
+This activity involves using an intent to start the camera on the android phone and then take a picture.
+When the picture has been taken, it is set to the Image view as a thumbnail.
