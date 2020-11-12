@@ -17,3 +17,9 @@ When the picture has been taken, it is set to the Image view as a thumbnail.This
 was taken, and then setting imageBitmap
 
 ## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP11%20SOURCE%20AND%20DOCUMENTATION/2020-11-11%20(2).png)
+
+
+## Audio Activity
+Here we are trying to use the devices microphone to record an audio.
+It involves creating a new recoder and giving it a bunch of methods .
+
