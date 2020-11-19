@@ -12,11 +12,13 @@ To start using Firebase, you need to sign up on fireBase, create a new project a
 
 
 ## Adding a delete feature and Logout button
-Here we are going to use one of the crude database operations, the delete method to remove users from the database.
-This is how it is implemented below in the code. when the delete button is clicked, the delete method is triggered and the user will be removed 
+Here we are going to use one of the crude database operations, 
+the delete method to remove users from the database.
+This is how it is implemented below in the code. 
+when the delete button is clicked, the delete method is triggered and the user will be removed 
 from the Firebase database. The Logout button is implemented with an intent to redirect to the home page activity.
 
-## 
+## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP%2012%20SOURCE%20AND%20DOCUMENTATION/2020-11-18%20(1).png)
 
 
 
