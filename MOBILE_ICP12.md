@@ -27,7 +27,7 @@ from the Firebase database. The Logout button is implemented with an intent to r
 The SQLite use case is an Employee and Employer database which stores employee and employer information such as first name, last name, date of birth 
 and other details.To implement this a database was created and a table was also created. The android.database.sqlite contains the SQLite database management classes that an application would use to manage its own private databse.openOrCreateDatabase method will open an existing database or create one in the application data area and the execSQL() method can be used to create tables. The below code snippet shows how to use the delete method to delete the whole database.
 
-## 
+## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP%2012%20SOURCE%20AND%20DOCUMENTATION/2020-11-19.png)
 
 
  
