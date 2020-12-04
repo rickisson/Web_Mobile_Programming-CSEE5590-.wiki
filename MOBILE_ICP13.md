@@ -21,8 +21,10 @@ After starting our intents, assuming we have some results, that is when the user
 ## Getting Name of User and Checking responses that Match with voice inputs
 This is the final stage where we call on the name method to extract the name from the text and and also call on the responses method to check for corresponding matches and respond based on what the user says. One could probably use switch statements here or just a bunch of if else statements for each condition as shown below in the code snippet.
 
-## 
+## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP%2013%20SOURCE%20AND%20DOCUMENTATION/conditionals.PNG)
 
+
+# Screenshots of speech to text in action 
 
 
 
