@@ -12,7 +12,6 @@ Here we start our intents, the recognizer intents to recognize speech and also w
 
 ## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP%2013%20SOURCE%20AND%20DOCUMENTATION/recognizer%20intent.PNG)
 
-
 # On Activity Results
 After starting our intents, assuming we have some results, that is when the user hits the speaker button and sends a voice message. If the results are not NULL and the resultCode  is okay, we wana get the string array results and display them on the Text view with the setText() method and after that we will call the response() method which will take care of all our conditional statements. Depending on what we want the response to be for each match.
 
@@ -25,6 +24,8 @@ This is the final stage where we call on the name method to extract the name fro
 
 
 # Screenshots of speech to text in action 
+
+## 
 
 
 
