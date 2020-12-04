@@ -25,7 +25,7 @@ This is the final stage where we call on the name method to extract the name fro
 
 # Screenshots of speech to text in action 
 
-## 
+## ![image](https://github.com/rickisson/Eric_Demo/blob/master/ICP%2013%20SOURCE%20AND%20DOCUMENTATION/phone1.jpg)
 
 
 
